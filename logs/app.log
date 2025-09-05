@@ -1,0 +1,12 @@
+2025-09-05 10:22:41,997 - WARNING - URL model not found
+2025-09-05 10:22:41,997 - WARNING - Email model not found
+2025-09-05 10:22:41,998 - WARNING - SMS model not found
+2025-09-05 10:22:42,066 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-05 10:22:42,066 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-05 10:23:16,558 - WARNING - URL model not found
+2025-09-05 10:23:16,558 - WARNING - Email model not found
+2025-09-05 10:23:16,558 - WARNING - SMS model not found
+2025-09-05 10:23:16,611 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-05 10:23:16,611 - INFO - [33mPress CTRL+C to quit[0m
